@@ -1,0 +1,193 @@
+[
+  {
+    "id": "q01",
+    "question": "退款申请期限是几天？",
+    "category": "术语",
+    "evidence": [
+      {
+        "source": "refund.md",
+        "quote": "普通商品签收后 7 天内可申请退款。"
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "定制商品签收后 7 天内能无理由退吗？需要说明普通商品规则和例外。",
+    "category": "多证据",
+    "evidence": [
+      {
+        "source": "refund.md",
+        "quote": "普通商品签收后 7 天内可申请退款。"
+      },
+      {
+        "source": "refund.md",
+        "quote": "定制商品不适用 7 天无理由退货。"
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "钱什么时候退回来？",
+    "category": "口语改写",
+    "evidence": [
+      {
+        "source": "refund.md",
+        "quote": "退款审核通过后，款项将在 3 个工作日内原路退回。"
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "付款以后多久发货？",
+    "category": "术语",
+    "evidence": [
+      {
+        "source": "shipping.md",
+        "quote": "付款后通常在 48 小时内发货。"
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "发货前后分别能不能取消订单？",
+    "category": "多证据",
+    "evidence": [
+      {
+        "source": "shipping.md",
+        "quote": "订单发货前可以申请取消。"
+      },
+      {
+        "source": "shipping.md",
+        "quote": "订单发货后不能取消，可按退货政策处理。"
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "快递说送到了但我没拿到，要多久内找人？",
+    "category": "口语改写",
+    "evidence": [
+      {
+        "source": "shipping.md",
+        "quote": "物流显示已签收但未收到包裹，请在 24 小时内联系人工客服。"
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "在哪里申请电子发票，要填写什么？",
+    "category": "术语",
+    "evidence": [
+      {
+        "source": "invoice.md",
+        "quote": "在订单详情页点击申请发票，填写抬头和邮箱。"
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "电子发票什么时候发送？",
+    "category": "术语",
+    "evidence": [
+      {
+        "source": "invoice.md",
+        "quote": "电子发票将在申请后 2 个工作日内发送到邮箱。"
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "发票抬头写错了怎么办？",
+    "category": "术语",
+    "evidence": [
+      {
+        "source": "invoice.md",
+        "quote": "发票抬头填错时，可申请红冲后重新开具。"
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "设备保修多久？",
+    "category": "术语",
+    "evidence": [
+      {
+        "source": "warranty.md",
+        "quote": "设备自签收之日起享有 12 个月保修。"
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "人为进水还能免费修吗？",
+    "category": "例外",
+    "evidence": [
+      {
+        "source": "warranty.md",
+        "quote": "人为进水或外力损坏不属于免费保修范围。"
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "维修要提供订单号和什么编号？",
+    "category": "术语",
+    "evidence": [
+      {
+        "source": "warranty.md",
+        "quote": "申请维修时需提供订单号和设备序列号。"
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "E1024 是什么意思？",
+    "category": "错误码",
+    "evidence": [
+      {
+        "source": "account.md",
+        "quote": "错误码 E1024 表示短信验证码已过期，请重新获取验证码。"
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "输错密码被锁了，多久能解锁？",
+    "category": "口语改写",
+    "evidence": [
+      {
+        "source": "account.md",
+        "quote": "连续输错密码 5 次后，账户会锁定 30 分钟。"
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "到哪里换绑手机号？",
+    "category": "口语改写",
+    "evidence": [
+      {
+        "source": "account.md",
+        "quote": "可在账户安全页面更换绑定手机号。"
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "积分能兑换运费券吗？",
+    "category": "无答案",
+    "evidence": []
+  },
+  {
+    "id": "q17",
+    "question": "国际订单需要缴多少关税？",
+    "category": "无答案",
+    "evidence": []
+  },
+  {
+    "id": "q18",
+    "question": "退款能退到另一张银行卡吗？",
+    "category": "无答案",
+    "evidence": []
+  }
+]
