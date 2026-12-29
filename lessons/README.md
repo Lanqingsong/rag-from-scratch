@@ -19,6 +19,7 @@
 | 06 | [BM25 关键词检索](06_BM25关键词检索.md) | *(knowledge_base.py)* | TF-IDF→BM25、专有名词命中 |
 | 07 | [混合检索与 RRF 融合](07_混合检索与RRF融合.md) | *(knowledge_base.py)* | 双路召回互补、RRF 公式推导 |
 | 08 | [Reranker 精排](08_Reranker精排.md) | *(knowledge_base.py)* | 双编码器 vs 交叉编码器、两阶段检索 |
+| 20 | [RAG 检索结果评测](20_RAG检索结果评测.md) | [eval_retrieval.py](eval_retrieval.py) | 证据标注、Hit@K、Recall@K、MRR@K、检索对照 |
 | 09 | [MultiQuery 检索扩写](09_MultiQuery检索扩写.md) | *(knowledge_base.py)* | LLM 改写查询、召回扩展 |
 | 10 | [RAG 完整流程](10_RAG完整流程.md) | *(全部文件)* | 端到端串联、设计决策解析 |
 | 11 | [LCEL 链式编程](11_LCEL链式编程.md) | *(llm_client.py)* | `\|` 管道语法、4 种链、热切换 |
@@ -38,7 +39,8 @@
 **第一阶段（概念基础）：** 01 → 02 → 03 → 04 → 05  
 动手运行每个 `.py` 文件，观察输出，修改参数体验变化。
 
-**第二阶段（检索核心）：** 06 → 07 → 08 → 09 → 15  
+**第二阶段（检索核心）：** 06 → 07 → 08 → 20 → 09 → 15
+
 这些是本项目最有技术含量的部分，边读文档边对照 `knowledge_base.py` 代码理解。
 
 **第三阶段（系统集成）：** 10 → 11 → 12 → 13 → 14  
