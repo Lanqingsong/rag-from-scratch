@@ -28,6 +28,17 @@ def _clean(text: str) -> str:
     return text.strip()
 
 
+def _preamble_chunks(text: str, metadata: dict, chunk_size: int,
+                     chunk_overlap: int) -> list[Document]:
+    """第一个边界之前的前言也要保留，不能在切分时静默丢弃。"""
+    preamble = text.strip()
+    if not preamble:
+        return []
+    if len(preamble) > chunk_size:
+        return _recursive_split(preamble, metadata, chunk_size, chunk_overlap)
+    return [Document(page_content=preamble, metadata=dict(metadata))]
+
+
 # ─────────────────────────────────────────────────────────────────────────────
 # 1. Markdown 标题切割
 # ─────────────────────────────────────────────────────────────────────────────
@@ -63,7 +74,8 @@ class MarkdownHeadingSplitter:
         if not matches:
             return _recursive_split(text, metadata, self.chunk_size, self.chunk_overlap)
 
-        chunks = []
+        chunks = _preamble_chunks(text[:matches[0].start()], metadata,
+                                  self.chunk_size, self.chunk_overlap)
         for i, m in enumerate(matches):
             start = m.start()
             end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
@@ -85,7 +97,8 @@ class MarkdownHeadingSplitter:
         matches = list(self._sub_pattern.finditer(text))
         if not matches:
             return _recursive_split(text, metadata, self.chunk_size, self.chunk_overlap)
-        chunks = []
+        chunks = _preamble_chunks(text[:matches[0].start()], metadata,
+                                  self.chunk_size, self.chunk_overlap)
         for i, m in enumerate(matches):
             start = m.start()
             end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
@@ -129,7 +142,8 @@ class RegexBoundarySplitter:
         if not matches:
             return _recursive_split(text, metadata, self.chunk_size, self.chunk_overlap)
 
-        chunks = []
+        chunks = _preamble_chunks(text[:matches[0].start()], metadata,
+                                  self.chunk_size, self.chunk_overlap)
         for i, m in enumerate(matches):
             start = m.start()
             end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
